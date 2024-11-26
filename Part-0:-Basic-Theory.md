@@ -19,6 +19,7 @@ The drag equation is nearly identical to the lift equation - `D = Cd * A * 0.5 *
 
 # Angle of Attack
 Angle of attack is simply the angle between the wing's chord line (its "forward" direction) and the incoming airflow.
+<br>
 <img src="https://github.com/user-attachments/assets/5a847830-e361-4d64-8e80-921aaa69cb69" width="50%" height="50%">
 <br>
 This angle, and the type of wing used, are what determines the coefficients of lift and drag for wings in Fin 3.
