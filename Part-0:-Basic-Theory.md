@@ -38,9 +38,14 @@ Here's a real life example of a stalled airfoil - notice the turbulent air, whic
 <br>
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg/1280px-1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg" width="50%" height="50%">
 <br>
+One more image, just to really drive the point home:
+<br>
+<img src="https://github.com/user-attachments/assets/dd0034d8-e72d-4b9d-9b96-708132ca6406" width="25%" height="25%">
+<br>
 
 # Why does this matter to me?
 Fin 3 has a rough approximation of stalling implemented, making use of lookup tables based on data from real airfoils. It's not perfect, but it's better than most old fin tools out there. Here's an example of the lift and drag curves for the symmetrical airfoil in Fin 3.
 <br>
 <img src="https://github.com/user-attachments/assets/8e69cb63-da05-411d-92e6-c73eadb26feb" width="512" height="512">
 <br>
+As you can see here, the symmetrical airfoil is most effectively used at an angle of attack below around 15 degrees. Past that, drag massively increases and lift begins to decay.
