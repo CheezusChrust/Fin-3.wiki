@@ -15,11 +15,32 @@ Lift is generated in Fin 3 based on the lift equation `L = Cl * A * 0.5 * r * V^
 
 When only taking into account the values that change, you get `L = Cl * V^2`. This means that, in level flight, lift scales quite quickly - if your airspeed doubles, the lift produced will increase by *4 times*.
 
-Drag is very similar and looks near identical to the lift equation - `D = Cd * A * 0.5 * r * V^2`.
+The drag equation is nearly identical to the lift equation - `D = Cd * A * 0.5 * r * V^2`.
 
 # Angle of Attack
 Angle of attack is simply the angle between the wing's chord line (its "forward" direction) and the incoming airflow.
 <img src="https://github.com/user-attachments/assets/5a847830-e361-4d64-8e80-921aaa69cb69" width="50%" height="50%">
-This angle, and the type of wing used, are what determines the coefficients of lift and drag for Fin 3.
+<br>
+This angle, and the type of wing used, are what determines the coefficients of lift and drag for wings in Fin 3.
+
+To massively simplify a complex concept, smooth airflow over a wing gives it high lift and low drag.
+
+As the angle of attack increases, the airflow reaches a point where it can no longer "stick" to the surface of the airfoil, causing it to stall.
+
+Here is an aircraft in level flight:
+<br>
+<img src="https://github.com/user-attachments/assets/c97cf413-759a-47c3-9060-a44b2872986f" width="50%" height="50%">
+<br>
+And here is the same aircraft at an extreme angle of attack, past the airfoil's critical angle of attack (the point at which it stalls):
+<img src="https://github.com/user-attachments/assets/cd6b57bf-03c8-400b-96ef-0cbea423e6ed" width="50%" height="50%">
+<br>
+Here's a real life example of a stalled airfoil - notice the turbulent air, which will cause a near total loss of drift and a huge increase in drag:
+<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg/1280px-1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg" width="50%" height="50%">
+<br>
+
+# Why does this matter to me?
+Fin 3 has a rough approximation of stalling implemented, making use of lookup tables based on data from real airfoils. It's not perfect, but it's better than most old fin tools out there. Here's an example of the lift and drag curves for the symmetrical airfoil in Fin 3.
 <br>
 <img src="https://github.com/user-attachments/assets/8e69cb63-da05-411d-92e6-c73eadb26feb" width="512" height="512">
+<br>
