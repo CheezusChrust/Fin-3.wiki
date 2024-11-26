@@ -31,7 +31,7 @@ Here is an aircraft in level flight:
 <br>
 <img src="https://github.com/user-attachments/assets/c97cf413-759a-47c3-9060-a44b2872986f" width="50%" height="50%">
 <br>
-And here is the same aircraft at an extreme angle of attack, past the airfoil's critical angle of attack (the point at which it stalls):
+And here is the same aircraft pitched past the airfoil's critical angle of attack (the point at which it stalls):
 <img src="https://github.com/user-attachments/assets/cd6b57bf-03c8-400b-96ef-0cbea423e6ed" width="50%" height="50%">
 <br>
 Here's a real life example of a stalled airfoil - notice the turbulent air, which will cause a near total loss of drift and a huge increase in drag:
