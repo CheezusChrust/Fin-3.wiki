@@ -1,4 +1,4 @@
-### This section will cover the very basics of the Fin 3 tool, and contains information you probably want to know.
+This section will cover the very basics of the Fin 3 tool, and contains information you probably want to know.
 Forget everything you know about Fin 2, and quite possibly any other fin tools, as they work far differently from this one.
 
 If you already know how airfoils work, you can skip this section.
