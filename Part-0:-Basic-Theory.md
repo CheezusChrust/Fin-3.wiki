@@ -39,7 +39,7 @@ Here's a real life example of a stalled airfoil - notice the turbulent air, whic
 <br>
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg/1280px-1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg" width="50%" height="50%">
 <br>
-One more image, just to really drive the point home:
+One more image, showing flow separation as the angle of attack increases:
 <br>
 <img src="https://github.com/user-attachments/assets/dd0034d8-e72d-4b9d-9b96-708132ca6406" width="25%" height="25%">
 <br>
